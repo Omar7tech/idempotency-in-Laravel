@@ -17,7 +17,8 @@ class OrderFactory extends Factory
     public function definition(): array
     {
         return [
-            //
+            'total_amount' => $this->faker->randomFloat(2, 10, 1000),
+            'discount_amount' => $this->faker->randomFloat(2, 0, 100),
         ];
     }
 }
